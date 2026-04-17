@@ -18,3 +18,4 @@ The DevLab Multi Hub Shield includes 2 relay channels for switching external loa
 - Verify relay voltage and current limits before wiring.
 - Use proper safety practices for mains-connected loads.
 - Keep control signals and high-power lines physically separated.
+- Change 1
