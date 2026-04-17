@@ -12,3 +12,7 @@ The shield includes 2 PWM-capable channels for signal-based control.
 
 - Match PWM frequency to the connected device requirements.
 - Confirm shared ground between controller and peripheral.
+
+## Test 
+
+Hola desde software/PWM
