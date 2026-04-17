@@ -2,7 +2,9 @@
 
 This is a modular shield expansion board designed to be compatible with various microcontroller platforms, including Pulsar, Xiao, Pi Pico, Feather, Devkit V4, and Mikro Bus. The shield provides a wide range of interfaces and features for prototyping and development, making it an ideal choice for makers, educators, and developers looking to expand their projects with additional connectivity and functionality.
 
-![DevLab Multi Hub Shield](resources/unit_top_v_1_0_0_ue0064_devlab_multihub_shield.png)
+![Pinout distribution for all supported compatibility formats](resources/unit_top_v_1_0_0_ue0064_devlab_multihub_shield.png)
+
+Pinout distribution view for all compatibility formats: Pulsar, Xiao, Pi Pico, Feather, Devkit V4, and Mikro Bus.
 
 ## Development Board
 
@@ -14,6 +16,7 @@ Universal modular expansion board for rapid prototyping and education.
 - Datasheet
 - Buy Now
 - Getting Started
+- [Chapters](Chapters)
 
 ## Overview
 
@@ -46,5 +49,7 @@ Universal modular expansion board for rapid prototyping and education.
 
 This project follows the license terms provided by UNIT Electronics.
 
-[Capitulo_prueba :)](Capitulo_prueba)
+[Chapter: Modules and Interfaces](Capitulo_prueba)
+
+[All Chapters](Chapters)
 
