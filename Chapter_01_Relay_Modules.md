@@ -3,7 +3,7 @@
 The DevLab Multi Hub Shield includes 2 relay channels for switching external loads.
 
 <div align="center">
-  <img src="/resources/img/relay/relaysection.png" width="550px" alt="Development Board">
+  <img src="resources/img/relay/relaysection.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
