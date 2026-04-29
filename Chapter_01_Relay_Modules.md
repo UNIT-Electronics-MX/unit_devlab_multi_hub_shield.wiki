@@ -6,7 +6,24 @@ The DevLab Multi Hub Shield includes 2 relay channels for switching external loa
   <img src="/resources/img/relay/relaysection.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
+
 ## Platform and programming languages
+
+| Arduino IDE | Thonny IDE | MicroPython
+|---------|-------------|-------------|
+
+## Overview
+
+| Properties | Value |
+|---------|-------------|
+| **Weight** | 3 g |
+| **Dimensions** | 38 mm x 20 mm x 2 mm |
+| **Module Power Supply** | 3.3 V / 5V |
+| **Charging current** | Per Channel: 2 to 15 mA (depending on the logic level) |
+| **Connectivity** | GPIO |
+| **Indicator** | Power LED |
+| **Operating Systems** | Windows, Linux,macOS |
+
 
 ## What It Does
 
@@ -34,7 +51,7 @@ It provides a dedicated 5V supply to power the relay coils, while the logic supp
 
 This program activates and deactivates a single-channel relay every second and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
 
-``` 
+```cpp 
 int IN_PIN  = 4;  // Digital pin where the IN pin is connected
 int T = 1000;     // Interval in milliseconds
 
@@ -64,7 +81,7 @@ void loop() {
 
 This program activate and deactivate a single-channel relay every second and change the status of the relay depends on what number , we send it trough the serial data 
 
-``` 
+```cpp 
 const int IN_PIN  = 4;                        // Digital pin where the IN pin is connected
 const int T = 1000;                           // Interval in milliseconds
 bool relayState = HIGH;                       //Turn off by default
@@ -121,7 +138,7 @@ void activateRelay(bool state) {
 ## MicroPython
 This program activates and deactivates a single-channel relay every second and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
 
-```
+```python
 # --------------------------------------------------
 # Relay Blink with On/Off Messages
 # --------------------------------------------------
@@ -159,7 +176,7 @@ while True:
 
 ```
 
-```
+```python
 # --------------------------------------------------
 # Relay Blink with On/Off read from terminal Serial
 # --------------------------------------------------
@@ -181,6 +198,13 @@ RELAY_PIN.value(1)  # Start with relay OFF (HIGH = OFF for active LOW)
 while True:
     now = utime.ticks_ms()
 
+    # Comprobamos si hay caracteres esperando en el buffer de entrada
+    res = select.select([sys.stdin], [], [], 0)
+    
+    if res[0]:
+        # Leemos un carácter de la consola
+        char = sys.stdin.read(1)
+        print(f"Recibiste: {char}")
     if not relay_on and utime.ticks_diff(now, last_tick) >= OFF_TIME:
         relay_on   = True
         last_tick  = now
@@ -193,6 +217,9 @@ while True:
         RELAY_PIN.value(1)  # HIGH = Relay OFF (active LOW)
         print("NO: Off NC: On")
 
-    # Other tasks can be performed here without blocking
+
+    
+
+
 
 ```
