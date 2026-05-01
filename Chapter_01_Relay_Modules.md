@@ -79,7 +79,46 @@ void loop() {
 }
 ``` 
 
-This program activate and deactivate a single-channel relay every second and change the status of the relay depends on what number , we send it trough the serial data 
+This program activates a single-channel relay when you press the button,and the relay is deactivated, when you drop the button, and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
+
+```cpp
+int IN_PIN  = 12;           // Digital pin where the IN pin is connected
+int BUT_PIN = 13;           //Button pin for toggle the action of the relay
+int LED_PIN = 14;           //LED Pin for visual effects of on/off behaviour
+
+void setup() {
+  // Initialize the pin as an output
+  pinMode(IN_PIN, OUTPUT);
+  pinMode(LED_PIN, OUTPUT);
+  pinMode(BUT_PIN,INPUT_PULLUP);
+  digitalWrite(IN_PIN, HIGH);
+  // Initialize the Serial port at 9600 baud
+  //Serial.begin(115200);
+  //while (!Serial) ;
+}
+
+void loop() {
+  if(digitalRead(BUT_PIN) == LOW){
+  // --- LOW (Relay ON) ---
+  digitalWrite(IN_PIN, LOW);
+  digitalWrite(LED_BUILT, HIGH);
+  //Serial.print("NO: On ");
+  //Serial.println("NC: Off");
+  }else{
+  // --- HIGH (Relay OFF) ---
+  digitalWrite(IN_PIN, HIGH);
+  digitalWrite(LED_BUILT, LOW);
+  //Serial.print("NO: Off ");
+  //Serial.println("NC: On");
+  
+  }
+  
+
+  
+}
+``` 
+
+This program activate a single-channel relay when the user introduce a 1 in the serial monitor, and deactivate the relay when introduce a 0 in the serial monitor.
 
 ```cpp 
 const int IN_PIN  = 4;                        // Digital pin where the IN pin is connected
@@ -175,6 +214,40 @@ while True:
     # Other tasks can be performed here without blocking
 
 ```
+
+This program activates a single-channel relay when you press the button,and the relay is deactivated, when you drop the button, and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
+
+```python
+import sys
+import select
+from machine import Pin
+
+# ————— Configuration —————
+RELAY_PIN = Pin(12, Pin.OUT)   				# GPIO pin for the relay
+BUTTON_PIN = Pin(13,Pin.IN,Pin.PULL_UP)		# GPIO pin for the button, with Pull UP interno
+LED_PIN = Pin(14,Pin.OUT)					# GPIO pin for the led
+
+# Initialize state
+relay_on  = False
+RELAY_PIN.value(1)  				# Start with relay OFF (HIGH = OFF for active LOW)
+
+# ————— Main loop (non‑blocking) —————
+while True:
+    #Relay ON
+    if boton.value() == 0:  # Con PULL_UP, presionado = 0
+        RELAY_PIN.value(0)
+        LED_PIN.value(1)
+        print("NO: Off NC: On")
+    #Relay OFF
+    else 
+        RELAY_PIN.value(1)  # HIGH = Relay OFF (active LOW)
+        LED_PIN.value(0)
+        print("NO: Off NC: Off")
+
+    # Other tasks can be performed here without blocking
+```
+
+This program activate a single-channel relay when the user introduce a 1 in the serial monitor, and deactivate the relay when introduce a 0 in the serial monitor.
 
 ```python
 # --------------------------------------------------
