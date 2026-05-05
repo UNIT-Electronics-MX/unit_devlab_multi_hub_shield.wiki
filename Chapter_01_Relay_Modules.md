@@ -46,7 +46,16 @@ It provides a dedicated 5V supply to power the relay coils, while the logic supp
 - The expected behavior of the relay module is:
   - Input Signal Low - Relay Coils Energized
   - Input Signal High - Relay Coils Not Energized
-  
+
+## Use Examples 
+
+### Connections
+The next picture indicates how to connect all the needle wires for work with the relay module of the shield with the example codes listed under in arduino or micropython language.
+<div align="center">
+  <img src="resources/img/relay/relaymodule.png" width="550px" alt="Pin Connections">
+  <p><em>Pin Connections</em></p>
+</div>
+
 ## Arduino IDE
 
 This program activates and deactivates a single-channel relay every second and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
