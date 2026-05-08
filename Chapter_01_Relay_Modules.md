@@ -51,14 +51,29 @@ It provides a dedicated 5V supply to power the relay coils, while the logic supp
 
 ### Connections
 The next picture indicates how to connect all the needle wires for work with the relay module of the shield with the example codes listed under in arduino or micropython language.
+
+It's very important to consider that the connector in the VIN it be setted to 3V3 connector, for microcontroller with the 3V3 working level.
+
 <div align="center">
   <img src="resources/img/relay/relaymodule.png" width="550px" alt="Pin Connections">
   <p><em>Pin Connections</em></p>
 </div>
 
-## Arduino IDE
+### Relay Terminals
+The connection of the relay terminals, are the next:
+- COM (Common): This is the main input or reference terminal. The load voltage is connected here to be switched between the other points (NO and NC).
+
+- NO (Normally Open): When the coil is de-energized, this terminal is physically disconnected from the COM terminal, leaving the circuit open. Once the coil is activated, the contact closes, allowing current to flow through this terminal.
+
+- NC (Normally Closed): When the coil is OFF, this terminal is connected to the COM terminal, keeping the circuit closed by default. When an ON signal is received, the contact opens and the current stops flowing.
 
 This program activates and deactivates a single-channel relay every second and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
+
+### Terminal uses 
+Technical Application of Terminals
+- NO (Normally Open) Usage: This configuration is used when the output device must remain de-energized by default and should only activate upon receiving a signal from the microcontroller.
+
+- NC (Normally Closed) Usage: This configuration is used when the device is required to be permanently energized, only interrupting the circuit when the relay is triggered (e.g., in fail-safe mechanisms, security systems, or alarms).
 
 ```cpp 
 int IN_PIN  = 4;  // Digital pin where the IN pin is connected
