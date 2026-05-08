@@ -1,53 +1,58 @@
 # Chapter 01: Relay Modules
 
-The DevLab Multi Hub Shield includes 2 relay channels for switching external loads.
-
 <div align="center">
   <img src="resources/img/relay/relaysection.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
-## Platform and programming languages
+# Introduction
 
-| Arduino IDE | Thonny IDE | MicroPython
-|---------|-------------|-------------|
+The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub Shield work as a control bridge, enabling the control of high-load devices using low-power digital signals from your microcontroller. This makes them ideal for projects requiring signal protection, such as motor control, LED lamps, and other high-power applications.
 
-## Overview
+# Key Technical Specifications
 
-| Properties | Value |
-|---------|-------------|
-| **Weight** | 3 g |
-| **Dimensions** | 38 mm x 20 mm x 2 mm |
-| **Module Power Supply** | 3.3 V / 5V |
-| **Charging current** | Per Channel: 2 to 15 mA (depending on the logic level) |
-| **Connectivity** | GPIO |
-| **Indicator** | Power LED |
-| **Operating Systems** | Windows, Linux,macOS |
+<div align="center">
 
+| **Parameter**   |            **Description**                                       | **Min** |       **Max**      | **Unit** |
+|:---------------:|:----------------------------------------------------------------:|:-------:|:------------------:|:--------:|
+|      $V_{CC}$   | Operation Voltage                                                |   3.3   |   5.5              |    V     |
+| $V_{Relay}$     | Input Voltage for the relay coils                                |    5    |   -                |    V     |
+|    $I_{CC}$     | Maximum current per channel(Logic Input)                         |    2    |   15               |    mA    |
+|      $V_C$      |         Maximum voltage to handle with the relay coils           |    -    |   30(DC)/125(AC)   |    V     |
+|      $I_C$      |         Maximum current to handle with the relay coils           |    -    |   1(DC)/0.3(AC)    |    A     |
 
-## What It Does
+</div>
 
-It provides a dedicated 5V supply to power the relay coils, while the logic supply is aligned with the microcontroller's I/O voltage (3.3V or 5V). The module accepts digital control signals to activate the relays, and the relay contacts are designed with normally open (NO) and normally closed (NC) configurations, offering versatile switching options.
+# Pinout
 
-## Typical Uses
+<div align="center">
+  <img src="resources/img/relay/pinout.png" width="550px" alt="Development Board">
+  <p><em>Pinout Relay Module</em></p>
 
-- Home Automation
-- IoT Projects
-- Automated Irrigation
-- Testing and Laboratory
-- Robotics and Mechatronics
-- Smart Agriculture
-- Security and Alarm Systems
-- Education and Demonstrations
+<br/>
 
-## Notes
+</div>
 
+# Characteristics
+
+- 2-channel PWM : Two independent channels for versatile control.
+- 5V and 3.3V Logic : Compatible with 3.3V and 5V microcontrollers.
+- Isolated signals : With a integrated optocoupler , your circuit is safe of overloads. 
 - This relay module are energized with a control input of **LOW** (0V) signal.
-- The expected behavior of the relay module is:
-  - Input Signal Low - Relay Coils Energized
-  - Input Signal High - Relay Coils Not Energized
+  - The expected behavior of the relay module is:
+    - Input Signal Low - Relay Coils Energized
+    - Input Signal High - Relay Coils Not Energized
 
-## Use Examples 
+# Safety Considerations
+
+- Ensure that the power supply has the correct voltage and current
+- Do not exceed the maximum values of module specifications
+- Ensure of relays($ Pin \, Relay \, Power \, Input $ )always be energized with a 5 V source, for ensure a right funcionality
+- The VCC pin of each module, must be connected to the same logic level of the microcontroller that you use:
+  - If you use a microcontroller with 5V, logic signal  connect $V_{CC}$ to 5 V
+  - If you use a microcontroller with 3.3 V logic signal, connect $V_{CC}$ to 3.3 V
+
+# Use Examples 
 
 ### Connections
 The next picture indicates how to connect all the needle wires for work with the relay module of the shield with the example codes listed under in arduino or micropython language.
