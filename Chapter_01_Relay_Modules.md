@@ -1,7 +1,7 @@
 # Chapter 01: Relay Modules
 
 <div align="center">
-  <img src="resources/img/relay/relaysection.png" width="550px" alt="Development Board">
+  <img src="resources/img/relay/relay.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
@@ -60,7 +60,7 @@ The next picture indicates how to connect all the needle wires for work with the
 It's very important to consider that the connector in the VIN it be setted to 3V3 connector, for microcontroller with the 3V3 working level.
 
 <div align="center">
-  <img src="resources/img/relay/relaymodule.png" width="550px" alt="Pin Connections">
+  <img src="resources/img/relay/connection.png" width="550px" alt="Pin Connections">
   <p><em>Pin Connections</em></p>
 </div>
 

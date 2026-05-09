@@ -1,4 +1,4 @@
-# Chapter 03: MikroBus
+# Chapter 08: MikroBus
 
 The board includes MikroBus-compatible expansion zones for click-style modules.
 
