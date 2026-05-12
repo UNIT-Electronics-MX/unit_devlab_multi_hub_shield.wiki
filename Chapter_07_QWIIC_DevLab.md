@@ -12,7 +12,10 @@ In this lesson, you will learn how to use the Qwiic connectors included in your 
 SparkFun's Qwiic Connect System uses 4-pin JST connectors to quickly interface development boards with sensors, LCDs, relays, and more. In short, Qwiic is a four-pin plug-and-receptacle system that adds an I2C interface to almost any project.
 
 # Key Technical Specifications
+
 All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm connectors to easily integrate sensors, actuators, and other peripherals.
+<div align="center">
+
 
 | Pin | Color | 
 | --- | --- |
@@ -20,6 +23,12 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 | SDA | Green |
 | 3.3 V | Red |
 | GND | Black |
+
+</div>
+<div align="center">
+  <img src="resources/img/qwiic/colors.png" width="300px" alt="Development Board">
+  <p><em>Connector Colors</em></p>
+</div>
 
 # Safety considerations
 
@@ -49,8 +58,15 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 # Use Examples 
 
 ## Connections
+<div align="center">
+  <img src="resources/img/qwiic/connection.png" width="550px" alt="Development Board">
+  <p><em>Pinout Relay Module</em></p>
 
+<br/>
 
+</div>
+
+## Example Code
 ```cpp 
 #include <Wire.h>
 #include <Adafruit_SSD1306.h>
@@ -102,8 +118,7 @@ void setup() {
 void loop() {
   delay(2000);
 
-
-   accel_sensor.read();
+  accel_sensor.read();
 
   // Get the acceleration values from the sensor
   x = accel_sensor.X;
@@ -131,10 +146,8 @@ void showSerial() {
 
 void showDisplay(){
 
-// 1. Limpiar el buffer de la pantalla (borra lo anterior)
   display.clearDisplay();
   
-  // 2. IMPORTANTE: Regresar el cursor al inicio (0,0)
   display.setCursor(1,0);
 
   display.print("X = ");
