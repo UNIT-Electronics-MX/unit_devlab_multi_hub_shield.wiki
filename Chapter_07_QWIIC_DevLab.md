@@ -30,7 +30,7 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
   <p><em>Connector Colors</em></p>
 </div>
 
-# Safety considerations
+# UNIT Safety considerations
 
 - Be careful with the wires in your connector; make sure the colors are correctly aligned.
 - Verify for your code the pinout for the specific microcontroller of our UNIT Family, like the table listed under.
@@ -44,6 +44,18 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 | UNIT Pulsar ESP32-C6 | 7 | 6 |
 | UNIT TouchDot S3 | 6 | 5 |
 | UNIT Pulsar H2 | 22 | 12 |
+
+# External Boards Safety Considerations
+- Verify the specific pin for the external brands boards , for code and connect the right wires to your shield.
+
+| **Tarjeta** | **SCL** | **SDA** |
+| --- | --- | --- |
+| ESP32 DevKitC V4 | 22 | 21 |
+| Feather | 11 | 12 |
+| Raspberry Pi Pico I2C0 | 2 | 1 |
+| Raspberry Pi Pico I2C1 | 5 | 4 |
+| Nano Board Format| 9 | 8 |
+| XIAO | D5 | D4 |
 
 # Pinout
 
@@ -72,8 +84,8 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 #include <Adafruit_SSD1306.h>
 #include "BMA250.h"
 
-#define SDA_PIN 8
-#define SCL_PIN 9
+#define SDA_PIN 6
+#define SCL_PIN 7
 
 #define SCREEN_WIDTH 128
 #define SCREEN_HEIGHT 64
