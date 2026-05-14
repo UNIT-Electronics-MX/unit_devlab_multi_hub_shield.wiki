@@ -18,7 +18,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 - Compatibility: Designed for seamless integration of any development board following the mikroBUS standard.
 
 <div align="center">
-  <img src="resources/img/boardassignment/mikroBUS.png" width="550px" alt="Development Board">
+  <img src="resources/img/boardassignment/mikrobus.jpg" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
@@ -30,7 +30,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 - Compatibility: Supports a diverse range of Feather-based boards, including ESP32 and specialized controllers.
 
 <div align="center">
-  <img src="resources/img/boardassignment/featherpinout.png" width="550px" alt="Development Board">
+  <img src="resources/img/boardassignment/feather.jpg" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
@@ -43,7 +43,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 - Compatibility: Designed for seamless integration of any development board following the Pi Pico footprint.
 
 <div align="center">
-  <img src="resources/img/boardassignment/pipico.svg" width="550px" alt="Development Board">
+  <img src="resources/img/boardassignment/pico.jpg" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
@@ -57,7 +57,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 - Compatibility: Designed for seamless integration of any development board following the ESP32 DEVKIT C V4
 
 <div align="center">
-  <img src="resources/img/boardassignment/devkitv4.png" width="550px" alt="Development Board">
+  <img src="resources/img/boardassignment/DEVKIT C V4.jpg" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
@@ -70,7 +70,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 - Compatibility: Designed for seamless integration of any development board following the Nano boards footprint.
 
 <div align="center">
-  <img src="resources/img/boardassignment/pulsarpinout.png" width="550px" alt="Development Board">
+  <img src="resources/img/boardassignment/pulsar.jpg" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
@@ -96,7 +96,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 - Compatibility: Designed for seamless integration of any development board following the CH340E module footprint.
 
 <div align="center">
-  <img src="resources/img/boardassignment/ch340.png" width="550px" alt="Development Board">
+  <img src="resources/img/boardassignment/ch340.jpg" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
