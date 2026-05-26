@@ -19,8 +19,8 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 
 | Pin | Color | 
 | --- | --- |
-| SCL | Yellow |
-| SDA | Green |
+| SDA | Yellow |
+| SCL | Green |
 | 3.3 V | Red |
 | GND | Black |
 
