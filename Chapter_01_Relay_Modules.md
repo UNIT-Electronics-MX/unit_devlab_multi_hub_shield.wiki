@@ -1,55 +1,86 @@
 # Chapter 01: Relay Modules
 
-The DevLab Multi Hub Shield includes 2 relay channels for switching external loads.
-
 <div align="center">
-  <img src="resources/img/relay/relaysection.png" width="550px" alt="Development Board">
+
+  <img src="resources/img/relay/relay.png" width="550px" alt="Development Board">
+
   <p><em>Development Board</em></p>
 </div>
 
-## Platform and programming languages
+# Introduction
 
-| Arduino IDE | Thonny IDE | MicroPython
-|---------|-------------|-------------|
+The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub Shield work as a control bridge, enabling the control of high-load devices using low-power digital signals from your microcontroller. This makes them ideal for projects requiring signal protection, such as motor control, LED lamps, and other high-power applications.
 
-## Overview
+# Key Technical Specifications
 
-| Properties | Value |
-|---------|-------------|
-| **Weight** | 3 g |
-| **Dimensions** | 38 mm x 20 mm x 2 mm |
-| **Module Power Supply** | 3.3 V / 5V |
-| **Charging current** | Per Channel: 2 to 15 mA (depending on the logic level) |
-| **Connectivity** | GPIO |
-| **Indicator** | Power LED |
-| **Operating Systems** | Windows, Linux,macOS |
+<div align="center">
 
+| **Parameter**   |            **Description**                                       | **Min** |       **Max**      | **Unit** |
+|:---------------:|:----------------------------------------------------------------:|:-------:|:------------------:|:--------:|
+|      $V_{CC}$   | Operation Voltage                                                |   3.3   |   5.5              |    V     |
+| $V_{Relay}$     | Input Voltage for the relay coils                                |    5    |   -                |    V     |
+|    $I_{CC}$     | Maximum current per channel(Logic Input)                         |    2    |   15               |    mA    |
+|      $V_C$      |         Maximum voltage to handle with the relay coils           |    -    |   30(DC)/125(AC)   |    V     |
+|      $I_C$      |         Maximum current to handle with the relay coils           |    -    |   1(DC)/0.3(AC)    |    A     |
 
-## What It Does
+</div>
 
-It provides a dedicated 5V supply to power the relay coils, while the logic supply is aligned with the microcontroller's I/O voltage (3.3V or 5V). The module accepts digital control signals to activate the relays, and the relay contacts are designed with normally open (NO) and normally closed (NC) configurations, offering versatile switching options.
+# Pinout
 
-## Typical Uses
+<div align="center">
+  <img src="resources/img/relay/pinout.png" width="550px" alt="Development Board">
+  <p><em>Pinout Relay Module</em></p>
 
-- Home Automation
-- IoT Projects
-- Automated Irrigation
-- Testing and Laboratory
-- Robotics and Mechatronics
-- Smart Agriculture
-- Security and Alarm Systems
-- Education and Demonstrations
+<br/>
 
-## Notes
+</div>
 
+# Characteristics
+
+- 2-channel PWM : Two independent channels for versatile control.
+- 5V and 3.3V Logic : Compatible with 3.3V and 5V microcontrollers.
+- Isolated signals : With a integrated optocoupler , your circuit is safe of overloads. 
 - This relay module are energized with a control input of **LOW** (0V) signal.
-- The expected behavior of the relay module is:
-  - Input Signal Low - Relay Coils Energized
-  - Input Signal High - Relay Coils Not Energized
-  
-## Arduino IDE
+  - The expected behavior of the relay module is:
+    - Input Signal Low - Relay Coils Energized
+    - Input Signal High - Relay Coils Not Energized
+
+# Safety Considerations
+
+- Ensure that the power supply has the correct voltage and current
+- Do not exceed the maximum values of module specifications
+- Ensure of relays($ Pin \, Relay \, Power \, Input $ )always be energized with a 5 V source, for ensure a right funcionality
+- The VCC pin of each module, must be connected to the same logic level of the microcontroller that you use:
+  - If you use a microcontroller with 5V, logic signal  connect $V_{CC}$ to 5 V
+  - If you use a microcontroller with 3.3 V logic signal, connect $V_{CC}$ to 3.3 V
+
+# Use Examples 
+
+### Connections
+The next picture indicates how to connect all the needle wires for work with the relay module of the shield with the example codes listed under in arduino or micropython language.
+
+It's very important to consider that the connector in the VIN it be setted to 3V3 connector, for microcontroller with the 3V3 working level.
+
+<div align="center">
+  <img src="resources/img/relay/connection.png" width="550px" alt="Pin Connections">
+  <p><em>Pin Connections</em></p>
+</div>
+
+### Relay Terminals
+The connection of the relay terminals, are the next:
+- COM (Common): This is the main input or reference terminal. The load voltage is connected here to be switched between the other points (NO and NC).
+
+- NO (Normally Open): When the coil is de-energized, this terminal is physically disconnected from the COM terminal, leaving the circuit open. Once the coil is activated, the contact closes, allowing current to flow through this terminal.
+
+- NC (Normally Closed): When the coil is OFF, this terminal is connected to the COM terminal, keeping the circuit closed by default. When an ON signal is received, the contact opens and the current stops flowing.
 
 This program activates and deactivates a single-channel relay every second and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
+
+### Terminal uses 
+Technical Application of Terminals
+- NO (Normally Open) Usage: This configuration is used when the output device must remain de-energized by default and should only activate upon receiving a signal from the microcontroller.
+
+- NC (Normally Closed) Usage: This configuration is used when the device is required to be permanently energized, only interrupting the circuit when the relay is triggered (e.g., in fail-safe mechanisms, security systems, or alarms).
 
 ```cpp 
 int IN_PIN  = 4;  // Digital pin where the IN pin is connected
@@ -79,7 +110,46 @@ void loop() {
 }
 ``` 
 
-This program activate and deactivate a single-channel relay every second and change the status of the relay depends on what number , we send it trough the serial data 
+This program activates a single-channel relay when you press the button,and the relay is deactivated, when you drop the button, and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
+
+```cpp
+int IN_PIN  = 12;           // Digital pin where the IN pin is connected
+int BUT_PIN = 13;           //Button pin for toggle the action of the relay
+int LED_PIN = 14;           //LED Pin for visual effects of on/off behaviour
+
+void setup() {
+  // Initialize the pin as an output
+  pinMode(IN_PIN, OUTPUT);
+  pinMode(LED_PIN, OUTPUT);
+  pinMode(BUT_PIN,INPUT_PULLUP);
+  digitalWrite(IN_PIN, HIGH);
+  // Initialize the Serial port at 9600 baud
+  //Serial.begin(115200);
+  //while (!Serial) ;
+}
+
+void loop() {
+  if(digitalRead(BUT_PIN) == LOW){
+  // --- LOW (Relay ON) ---
+  digitalWrite(IN_PIN, LOW);
+  digitalWrite(LED_BUILT, HIGH);
+  //Serial.print("NO: On ");
+  //Serial.println("NC: Off");
+  }else{
+  // --- HIGH (Relay OFF) ---
+  digitalWrite(IN_PIN, HIGH);
+  digitalWrite(LED_BUILT, LOW);
+  //Serial.print("NO: Off ");
+  //Serial.println("NC: On");
+  
+  }
+  
+
+  
+}
+``` 
+
+This program activate a single-channel relay when the user introduce a 1 in the serial monitor, and deactivate the relay when introduce a 0 in the serial monitor.
 
 ```cpp 
 const int IN_PIN  = 4;                        // Digital pin where the IN pin is connected
@@ -175,6 +245,40 @@ while True:
     # Other tasks can be performed here without blocking
 
 ```
+
+This program activates a single-channel relay when you press the button,and the relay is deactivated, when you drop the button, and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
+
+```python
+import sys
+import select
+from machine import Pin
+
+# ————— Configuration —————
+RELAY_PIN = Pin(12, Pin.OUT)   				# GPIO pin for the relay
+BUTTON_PIN = Pin(13,Pin.IN,Pin.PULL_UP)		# GPIO pin for the button, with Pull UP interno
+LED_PIN = Pin(14,Pin.OUT)					# GPIO pin for the led
+
+# Initialize state
+relay_on  = False
+RELAY_PIN.value(1)  				# Start with relay OFF (HIGH = OFF for active LOW)
+
+# ————— Main loop (non‑blocking) —————
+while True:
+    #Relay ON
+    if boton.value() == 0:  # Con PULL_UP, presionado = 0
+        RELAY_PIN.value(0)
+        LED_PIN.value(1)
+        print("NO: Off NC: On")
+    #Relay OFF
+    else 
+        RELAY_PIN.value(1)  # HIGH = Relay OFF (active LOW)
+        LED_PIN.value(0)
+        print("NO: Off NC: Off")
+
+    # Other tasks can be performed here without blocking
+```
+
+This program activate a single-channel relay when the user introduce a 1 in the serial monitor, and deactivate the relay when introduce a 0 in the serial monitor.
 
 ```python
 # --------------------------------------------------
