@@ -32,9 +32,13 @@ Short description of what the module does and when to use it.
 
 ## Key Technical Specifications
 
+<div align="center">
+
 | Parameter | Description | Min | Max | Unit |
 |---|---|---:|---:|---|
 | VCC | Operating voltage | 3.3 | 5 | V |
+
+</div>
 
 ## Pinout
 

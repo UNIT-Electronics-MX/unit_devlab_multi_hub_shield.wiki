@@ -1,4 +1,4 @@
-# 05 RGB Matrix
+# 04 RGB Matrix
 
 <div align="center">
   <img src="resources/img/rgb/rgb.png" width="550px" alt="Development Board">
@@ -88,3 +88,11 @@ void loop() {
     delay(1000);
 }
 ```
+
+---
+
+<div align="center">
+
+[◀ Previous: Display Hub](03_Display_Hub) | [▲ Up](Home) | [Next: Relay Modules ▶](05_Relay_Modules)
+
+</div>

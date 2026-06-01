@@ -87,3 +87,11 @@ It is important to know the pin distribution on the UNIT Pulsar C6 development b
   <img src="resources/img/pinout.png" width="700px" alt="UNIT Pulsar C6 pinout diagram">
   <p><em>UNIT Pulsar C6 pinout diagram</em></p>
 </div>
+
+---
+
+<div align="center">
+
+[◀ Previous: Home](Home) | [▲ Up](Home) | [Next: Board Assignment ▶](01_Board_Assignment)
+
+</div>

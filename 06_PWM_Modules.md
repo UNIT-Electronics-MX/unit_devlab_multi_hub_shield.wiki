@@ -122,3 +122,11 @@ void loop() {
   }
 }
 ```
+
+---
+
+<div align="center">
+
+[◀ Previous: Relay Modules](05_Relay_Modules) | [▲ Up](Home) | [Next: Tone Buzzer ▶](07_Tone_Buzzer)
+
+</div>

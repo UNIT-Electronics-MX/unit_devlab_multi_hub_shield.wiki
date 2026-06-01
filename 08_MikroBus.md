@@ -11,6 +11,8 @@ The shield includes two mikroBUS-compatible sockets for rapid integration of Cli
 
 ## Key Technical Specifications
 
+<div align="center">
+
 | Parameter | Description | Value |
 |---|---|---|
 | Sockets | Number of mikroBUS-compatible zones | 2 |
@@ -19,12 +21,16 @@ The shield includes two mikroBUS-compatible sockets for rapid integration of Cli
 | Connector style | Standard mikroBUS pin layout | 2 x 8 pins |
 | Module ecosystem | Compatible module family | Click boards and mikroBUS-compatible boards |
 
+</div>
+
 ## Pinout
 
 <div align="center">
   <img src="resources/img/boardassignment/mikroBUS.png" width="650px" alt="mikroBUS pinout specification">
   <p><em>mikroBUS pinout specification</em></p>
 </div>
+
+<div align="center">
 
 | Pin | Function | Description |
 |---|---|---|
@@ -43,6 +49,8 @@ The shield includes two mikroBUS-compatible sockets for rapid integration of Cli
 | +3.3V | Power | 3.3 V supply rail |
 | +5V | Power | 5 V supply rail |
 | GND | Ground | Reference ground |
+
+</div>
 
 ## Features
 
@@ -89,3 +97,11 @@ The mikroBUS interface can be used with many types of Click boards and compatibl
 ### Validation Status
 
 Compatibility is based on electrical and mechanical adherence to the mikroBUS pin layout. Individual module validation may vary depending on the peripheral, software implementation, and target microcontroller configuration.
+
+---
+
+<div align="center">
+
+[◀ Previous: Tone Buzzer](07_Tone_Buzzer) | [▲ Up](Home) | [Next: Home ▶](Home)
+
+</div>

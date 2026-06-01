@@ -1,4 +1,4 @@
-# 03 DevLab / Grove / QWIIC / STEMMA
+# 02 DevLab / Grove / QWIIC / STEMMA
 
 <div align="center">
   <img src="resources/img/qwiic/qwiic.png" width="550px" alt="DevLab, Grove, QWIIC, and STEMMA connector area">
@@ -37,12 +37,16 @@ STEMMA QT is Adafruit's compact I2C connector ecosystem. It is physically compat
 
 ## Ecosystem Differences
 
+<div align="center">
+
 | Ecosystem | Common Connector | Typical Signals | Main Use | Compatibility Notes |
 |---|---|---|---|---|
 | DevLab | UNIT 4-pin JST-style connector | Depends on module: I2C, UART, PWM, WS2812/NeoPixel, ADC, digital I/O, power | UNIT boards, shields, sensors, displays, and functional modules | Same ecosystem, but not all DevLab ports are protocol-compatible |
 | Grove | Grove 4-pin connector | Varies by module: I2C, digital, analog, UART | Education, prototyping, and sensor modules | Use an adapter cable for I2C modules and verify signal order |
 | QWIIC | JST-SH 1.0 mm, 4-pin | 3.3 V, GND, SDA, SCL | SparkFun I2C modules | Usually 3.3 V; verify voltage before connecting |
 | STEMMA QT | JST-SH 1.0 mm, 4-pin | VCC, GND, SDA, SCL | Adafruit compact I2C modules | Often cable-compatible with QWIIC; verify each module's voltage support |
+
+</div>
 
 The important point is that I2C modules share the same basic electrical signals, but connector shape, cable orientation, supported voltage, and protocol assignment can vary. Before connecting any external module, confirm the connector type, pin order, voltage range, and expected signal protocol.
 
@@ -70,6 +74,8 @@ UNIT development boards are designed to simplify expansion through compact 4-pin
 - Be careful with the wires in your connector; make sure the colors are correctly aligned.
 - Verify the pinout for the specific UNIT Family microcontroller used by your code.
 
+<div align="center">
+
 | **Tarjeta** | **SCL** | **SDA** |
 | --- | --- | --- |
 | Dual MCU One RP2040 | 5 | 4 |
@@ -80,10 +86,14 @@ UNIT development boards are designed to simplify expansion through compact 4-pin
 | UNIT TouchDot S3 | 6 | 5 |
 | UNIT Pulsar H2 | 22 | 12 |
 
+</div>
+
 ## External Board Safety Considerations
 
 - Verify the I2C pins for external development boards before connecting the wires to your shield.
 - Grove modules may use a different physical connector format, so use the correct adapter cable and confirm the signal order.
+
+<div align="center">
 
 | **Tarjeta** | **SCL** | **SDA** |
 | --- | --- | --- |
@@ -93,6 +103,8 @@ UNIT development boards are designed to simplify expansion through compact 4-pin
 | Raspberry Pi Pico I2C1 | 5 | 4 |
 | Nano Board Format | 9 | 8 |
 | XIAO | D5 | D4 |
+
+</div>
 
 ## Pinout
 
@@ -216,3 +228,11 @@ void showDisplay(){
   display.display();
 }
 ```
+
+---
+
+<div align="center">
+
+[◀ Previous: Board Assignment](01_Board_Assignment) | [▲ Up](Home) | [Next: Display Hub ▶](03_Display_Hub)
+
+</div>

@@ -21,6 +21,8 @@ Universal modular expansion board for rapid prototyping and education.
 
 ## Overview
 
+<div align="center">
+
 | Feature | Description |
 | --- | --- |
 | Support Shield Format | Pulsar, Xiao, Pi Pico, Feather, Devkit V4, Mikro Bus |
@@ -39,6 +41,8 @@ Universal modular expansion board for rapid prototyping and education.
 | LEDs | 4 LEDs for status indication and feedback |
 | Power Delivery | Supports USB-C, 3.3V, 5V, and external power supply options for versatile power management |
 
+</div>
+
 ## Applications
 
 - Prototyping: Quickly develop and test ideas.
@@ -50,4 +54,10 @@ Universal modular expansion board for rapid prototyping and education.
 
 This project follows the license terms provided by UNIT Electronics.
 
-[Documentation Index](Documentation_Index)
+---
+
+<div align="center">
+
+[Documentation Index](Documentation_Index) | [Next: Getting Started ▶](00_Getting_Started)
+
+</div>

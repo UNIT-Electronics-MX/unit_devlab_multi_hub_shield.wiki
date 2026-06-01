@@ -1,4 +1,4 @@
-# 04 Display Hub
+# 03 Display Hub
 
 ## Overview
 
@@ -130,3 +130,11 @@ Once the initial test is successful, the system is ready for further development
 - PWM signal generation for control applications.
 - Sensor integration through DevLab or Gravity connectors.
 - User interaction using buttons and the LED matrix.
+
+---
+
+<div align="center">
+
+[◀ Previous: DevLab / Grove / QWIIC / STEMMA](02_DevLab_Grove_QWIIC_STEMMA) | [▲ Up](Home) | [Next: RGB Matrix ▶](04_RGB_Matrix)
+
+</div>
