@@ -12,5 +12,5 @@ This index groups all module documentation chapters for the DevLab Multi Hub Shi
 
 ## Related
 
-- [Modules and Interfaces Overview](Capitulo_prueba)
+- [Modules and Interfaces Overview](Getting_Started)
 - [Home](Home)

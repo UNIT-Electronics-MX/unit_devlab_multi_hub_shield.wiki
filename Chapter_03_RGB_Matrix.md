@@ -1,13 +1,13 @@
-# Chapter 03: NeoPixel
+# Chapter 03: Addressable RGB LEDs
 
 <div align="center">
-  <img src="resources/img/neopixel/neopixel.png" width="550px" alt="Development Board">
+  <img src="resources/img/rgb/rgb.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
 # Introduction
 
-The NeoPixel matrix included in your UNIT DevLab: Multi Hub Shield features 25 addressable LEDs, perfect for creating visual effects, animations, and various other applications. These are RGB LEDs that can be individually controlled via serial communication in a daisy-chain configuration, simplifying the wiring and control of multiple units.
+The Addressable RGB LEDs matrix included in your UNIT DevLab: Multi Hub Shield features 25 addressable LEDs, perfect for creating visual effects, animations, and various other applications. These are RGB LEDs that can be individually controlled via serial communication in a daisy-chain configuration, simplifying the wiring and control of multiple units.
 
 # Key Technical Specifications
 
@@ -24,7 +24,7 @@ The NeoPixel matrix included in your UNIT DevLab: Multi Hub Shield features 25 a
 # Pinout
 
 <div align="center">
-  <img src="resources/img/neopixel/pinout.png" width="550px" alt="Development Board">
+  <img src="resources/img/rgb/pinout.png" width="550px" alt="Development Board">
   <p><em>Pinout Relay Module</em></p>
 
 <br/>
@@ -35,7 +35,7 @@ The NeoPixel matrix included in your UNIT DevLab: Multi Hub Shield features 25 a
 
 - 25 Addressable LEDs: Features a 5x5 matrix of 25 smart LEDs, each with a unique address. This allows for independent software control of brightness and color for every individual LED.
 
-- Single-Pin Control (Data Bus): Utilizing the serial protocol powered by NeoPixel technology, the entire matrix can be controlled using just one digital pin on the microcontroller, optimizing hardware resource usage.
+- Single-Pin Control (Data Bus): Utilizing the serial protocol powered by Addressable RGB LEDs technology, the entire matrix can be controlled using just one digital pin on the microcontroller, optimizing hardware resource usage.
 
 - 24-Bit RGB Color Gamut: Each LED can produce up to 16.7 million colors by mixing its three internal channels (Red, Green, and Blue), each offering 256 levels of intensity.
 
@@ -45,21 +45,21 @@ The NeoPixel matrix included in your UNIT DevLab: Multi Hub Shield features 25 a
 # Use Examples 
 
 ## Connections
-The image illustrates the required connections, which only need a single digital pin acting as a user-configurable digital output, and its nedeed to be connected in the last connector with the label of Neopixel in your shield, because is the pin with assign of the data in pin for work with the neopixel matrix.
+The image illustrates the required connections, which only need a single digital pin acting as a user-configurable digital output, and its nedeed to be connected in the last connector with the label of Addressable RGB LEDs in your shield, because is the pin with assign of the data in pin for work with the Addressable RGB LEDs matrix.
 
 <div align="center">
-  <img src="resources/img/neopixel/connection.png" width="550px" alt="Pin Connections">
+  <img src="resources/img/rgb/connection.png" width="550px" alt="Pin Connections">
   <p><em>Pin Connections</em></p>
 </div>
 
 ## Example Code
 Load the example code in your board .
 ```cpp 
-/** @file neopixels.ino
-* @brief UNIT Devlab Multi Hub Shield – Modulo NeoPixel
+/** @file Addressable RGB LEDss.ino
+* @brief UNIT Devlab Multi Hub Shield – Modulo Addressable RGB LEDs
 *
 * Este modulo implementa el uso basico de pines digitales 
-* para el uso y funcionamiento de la matriz neopixel de tu 
+* para el uso y funcionamiento de la matriz Addressable RGB LEDs de tu 
 * Multi Hub Shield con animaciones predefinidas en la biblioteca animations
 *
 *
