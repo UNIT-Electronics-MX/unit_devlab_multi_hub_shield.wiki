@@ -19,7 +19,9 @@ Several connector ecosystems solve the same general problem: they let you connec
 
 ### DevLab
 
-DevLab is the UNIT Electronics connector ecosystem used to simplify module integration across UNIT boards and shields. Unlike QWIIC and STEMMA QT, which are mainly focused on I2C, DevLab connectors may be assigned to different protocols or signal types depending on the module area. Examples include I2C, UART, PWM, WS2812/NeoPixel data, ADC/analog input, and digital I/O.
+DevLab is the UNIT Electronics connector ecosystem used to simplify module integration across UNIT boards and shields. Unlike QWIIC and STEMMA QT, which are mainly focused on I2C, DevLab connectors may be assigned to different protocols or signal types depending on the module area. Examples include I2C, UART, PWM, WS2812/NeoPixel data, CAN/TWAI, ADC/analog input, and digital I/O.
+
+**Important:** Each DevLab port supports only one protocol at a time. The same physical port can be configured for different protocols (I2C, UART, CAN, RGB NeoPixel, etc.), but you cannot multiplex different protocols simultaneously on the same port. The protocol assignment depends on the specific module and board configuration.
 
 Because DevLab can carry different signal types, compatibility must be checked module by module. A DevLab cable or connector shape does not guarantee that every DevLab module is interchangeable with every other DevLab port.
 
@@ -61,7 +63,7 @@ STEMMA QT is Adafruit's compact I2C connector ecosystem. It is physically compat
 
 | Ecosystem | Common Connector | Typical Signals | Main Use | Compatibility Notes |
 |---|---|---|---|---|
-| DevLab | UNIT 4-pin JST-style connector | Depends on module: I2C, UART, PWM, WS2812/NeoPixel, ADC, digital I/O, power | UNIT boards, shields, sensors, displays, and functional modules | Same ecosystem, but not all DevLab ports are protocol-compatible |
+| DevLab | UNIT 4-pin JST-style connector | One protocol at a time: I2C, UART, PWM, WS2812/NeoPixel, CAN/TWAI, ADC, digital I/O, power | UNIT boards, shields, sensors, displays, and functional modules | Each port supports ONE protocol at a time - no multiplexing. Protocol depends on module configuration |
 | Grove | Grove 4-pin connector | Varies by module: I2C, digital, analog, UART | Education, prototyping, and sensor modules | Use an adapter cable for I2C modules and verify signal order |
 | QWIIC | JST-SH 1.0 mm, 4-pin | 3.3 V, GND, SDA, SCL | SparkFun I2C modules | Usually 3.3 V; verify voltage before connecting |
 | STEMMA QT | JST-SH 1.0 mm, 4-pin | VCC, GND, SDA, SCL | Adafruit compact I2C modules | Often cable-compatible with QWIIC; verify each module's voltage support |
