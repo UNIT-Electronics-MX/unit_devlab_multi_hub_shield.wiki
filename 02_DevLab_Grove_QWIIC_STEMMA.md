@@ -23,17 +23,37 @@ DevLab is the UNIT Electronics connector ecosystem used to simplify module integ
 
 Because DevLab can carry different signal types, compatibility must be checked module by module. A DevLab cable or connector shape does not guarantee that every DevLab module is interchangeable with every other DevLab port.
 
+<div align="center">
+  <img src="resources/img/qwiic/logo/1.png" width="300px" alt="DevLab logo">
+  <p><em>DevLab Ecosystem</em></p>
+</div>
+
 ### Grove
 
 Grove is a modular connector ecosystem commonly used with educational and rapid-prototyping hardware. Grove modules usually use 4-pin cables and may carry I2C, digital, analog, or UART signals depending on the module. For I2C Grove modules, the relevant signals are VCC, GND, SDA, and SCL.
+
+<div align="center">
+  <img src="resources/img/qwiic/logo/4.png" width="300px" alt="Grove logo">
+  <p><em>Grove Ecosystem</em></p>
+</div>
 
 ### QWIIC
 
 QWIIC is SparkFun's I2C connector ecosystem. It commonly uses 4-pin JST-SH cables and is intended to reduce wiring mistakes by carrying only the I2C bus and power signals. QWIIC modules are typically designed for 3.3 V operation, so voltage compatibility should always be checked.
 
+<div align="center">
+  <img src="resources/img/qwiic/logo/3.png" width="300px" alt="QWIIC logo">
+  <p><em>QWIIC Ecosystem</em></p>
+</div>
+
 ### STEMMA QT
 
 STEMMA QT is Adafruit's compact I2C connector ecosystem. It is physically compatible with the same small JST-SH style used by QWIIC in many cases, but module voltage support depends on the specific board. Some STEMMA QT modules include level shifting or voltage regulation, while others do not.
+
+<div align="center">
+  <img src="resources/img/qwiic/logo/2.png" width="300px" alt="STEMMA QT logo">
+  <p><em>STEMMA QT Ecosystem</em></p>
+</div>
 
 ## Ecosystem Differences
 
@@ -175,7 +195,6 @@ void setup() {
   display.println("       WELCOME");
 
   display.display();
-
   accel_sensor.begin(BMA250_range_2g, BMA250_update_time_64ms);
 }
 void loop() {
