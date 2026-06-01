@@ -1,5 +1,7 @@
 # 00 Getting Started
 
+## Overview
+
 This section explains how to configure Arduino IDE for the UNIT Pulsar C6 development board, which is based on the ESP32 microcontroller.
 
 <div align="center">
@@ -78,3 +80,8 @@ void loop() {
 ## Pinout
 
 It is important to know the pin distribution on the UNIT Pulsar C6 development board. In the previous example, GPIO8 is used because it is connected to the onboard NeoPixel LED.
+
+<div align="center">
+  <img src="/resources/img/pinout.jpeg" width="700px" alt="UNIT Pulsar C6 pinout diagram">
+  <p><em>UNIT Pulsar C6 pinout diagram</em></p>
+</div>

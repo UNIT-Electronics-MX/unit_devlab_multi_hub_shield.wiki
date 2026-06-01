@@ -1,15 +1,15 @@
-# 03 RGB Matrix
+# 04 RGB Matrix
 
 <div align="center">
   <img src="resources/img/rgb/rgb.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
-# Introduction
+## Overview
 
 The Addressable RGB LEDs matrix included in your UNIT DevLab: Multi Hub Shield features 25 addressable LEDs, perfect for creating visual effects, animations, and various other applications. These are RGB LEDs that can be individually controlled via serial communication in a daisy-chain configuration, simplifying the wiring and control of multiple units.
 
-# Key Technical Specifications
+## Key Technical Specifications
 
 <div align="center">
 
@@ -21,17 +21,17 @@ The Addressable RGB LEDs matrix included in your UNIT DevLab: Multi Hub Shield f
 
 </div>
 
-# Pinout
+## Pinout
 
 <div align="center">
-  <img src="resources/img/rgb/pinout.png" width="550px" alt="Development Board">
-  <p><em>Pinout Relay Module</em></p>
+  <img src="resources/img/rgb/pinout.png" width="550px" alt="RGB matrix pinout">
+  <p><em>RGB matrix pinout</em></p>
 
 <br/>
 
 </div>
 
-# Characteristics
+## Features
 
 - 25 Addressable LEDs: Features a 5x5 matrix of 25 smart LEDs, each with a unique address. This allows for independent software control of brightness and color for every individual LED.
 
@@ -42,9 +42,8 @@ The Addressable RGB LEDs matrix included in your UNIT DevLab: Multi Hub Shield f
 - Daisy-Chain Architecture: The design allows the data signal to flow sequentially from one LED to the next, making it easy to create visual effects, animations, or scrolling text.
 
 
-# Use Examples 
-
-## Connections
+## Use Examples
+### Connections
 The image illustrates the required connections, which only need a single digital pin acting as a user-configurable digital output, and its nedeed to be connected in the last connector with the label of Addressable RGB LEDs in your shield, because is the pin with assign of the data in pin for work with the Addressable RGB LEDs matrix.
 
 <div align="center">
@@ -52,7 +51,7 @@ The image illustrates the required connections, which only need a single digital
   <p><em>Pin Connections</em></p>
 </div>
 
-## Example Code
+### Example Code
 Load the example code in your board .
 ```cpp 
 /** @file Addressable RGB LEDss.ino

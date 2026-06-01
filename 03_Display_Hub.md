@@ -1,4 +1,6 @@
-# 02 Display Hub
+# 03 Display Hub
+
+## Overview
 
 The shield provides a display-oriented area for visual output and user feedback.
 
@@ -20,7 +22,7 @@ The shield provides a display-oriented area for visual output and user feedback.
 <div align="center">
   <img src="resources/img/i2c/spi.png" width="200px" alt="TFT display">
   <p><em>TFT display</em></p>
-</div   >
+</div>
 
 ## Typical Uses
 
@@ -33,7 +35,9 @@ The shield provides a display-oriented area for visual output and user feedback.
 - Confirm display voltage requirements (3.3V or 5V).
 - Confirm I2C address to avoid conflicts with other devices.
 
-## Example Display Connections
+## Use Examples
+
+### Display Connections
 
 <div align="center">
   <img src="resources/img/i2c/oled.png" width="400px" alt="OLED display connection">
@@ -54,7 +58,7 @@ For the Pulsar C6, the default I2C configuration is:
 
 Ensure that the display module operates within the same voltage domain as the board. Incorrect voltage selection may prevent operation or damage the device.
 
-## Initial Test Application
+### Initial Test Application
 
 The following example initializes the I2C interface and displays a basic message on the OLED. This confirms correct communication between the microcontroller and the display.
 
@@ -95,7 +99,7 @@ void loop() {
 }
 ```
 
-## Code Description
+### Code Description
 
 The program begins by initializing the serial interface for debugging. The I2C bus is then configured using the defined SDA and SCL pins for the selected platform.
 
@@ -103,7 +107,7 @@ The OLED display is initialized using its default I2C address (`0x3C`). If the d
 
 After initialization, the display buffer is cleared and a simple text message is rendered. This confirms that communication is established and that the system is functioning correctly.
 
-## Validation and Expected Behavior
+### Validation and Expected Behavior
 
 After uploading the code:
 
@@ -118,7 +122,7 @@ This validation step confirms:
 - Proper platform integration.
 - Working development environment.
 
-## Next Steps
+### Next Steps
 
 Once the initial test is successful, the system is ready for further development. Additional Multi Hub Shield features can be progressively enabled, including:
 

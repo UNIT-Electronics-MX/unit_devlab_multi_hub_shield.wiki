@@ -1,15 +1,15 @@
-# 01 Relay Modules
+# 02 Relay Modules
 
 <div align="center">
   <img src="resources/img/relay/relay.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
 
-# Introduction
+## Overview
 
 The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub Shield work as a control bridge, enabling the control of high-load devices using low-power digital signals from your microcontroller. This makes them ideal for projects requiring signal protection, such as motor control, LED lamps, and other high-power applications.
 
-# Key Technical Specifications
+## Key Technical Specifications
 
 <div align="center">
 
@@ -23,7 +23,7 @@ The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub 
 
 </div>
 
-# Pinout
+## Pinout
 
 <div align="center">
   <img src="resources/img/relay/pinout.png" width="550px" alt="Development Board">
@@ -33,7 +33,7 @@ The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub 
 
 </div>
 
-# Characteristics
+## Features
 
 - 2-channel PWM : Two independent channels for versatile control.
 - 5V and 3.3V Logic : Compatible with 3.3V and 5V microcontrollers.
@@ -43,7 +43,7 @@ The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub 
     - Input Signal Low - Relay Coils Energized
     - Input Signal High - Relay Coils Not Energized
 
-# Safety Considerations
+## Safety Considerations
 
 - Ensure that the power supply has the correct voltage and current
 - Do not exceed the maximum values of module specifications
@@ -52,8 +52,7 @@ The 2-Channel G6K-2G-Y-TR Relay Modules included in your UNIT DevLab: Multi Hub 
   - If you use a microcontroller with 5V, logic signal  connect $V_{CC}$ to 5 V
   - If you use a microcontroller with 3.3 V logic signal, connect $V_{CC}$ to 3.3 V
 
-# Use Examples 
-
+## Use Examples
 ### Connections
 The next picture indicates how to connect all the needle wires for work with the relay module of the shield with the example codes listed under in arduino or micropython language.
 
@@ -74,8 +73,9 @@ The connection of the relay terminals, are the next:
 
 This program activates and deactivates a single-channel relay every second and prints the current state of the Normally Open (NO) and Normally Closed (NC) contacts to the serial console. As mentioned in the previous section, this relay module uses active-low logic. The relay is energized when the IN pin is low (0 V).
 
-### Terminal uses 
-Technical Application of Terminals
+### Terminal Usage
+
+Technical application of terminals:
 - NO (Normally Open) Usage: This configuration is used when the output device must remain de-energized by default and should only activate upon receiving a signal from the microcontroller.
 
 - NC (Normally Closed) Usage: This configuration is used when the device is required to be permanently energized, only interrupting the circuit when the relay is triggered (e.g., in fail-safe mechanisms, security systems, or alarms).

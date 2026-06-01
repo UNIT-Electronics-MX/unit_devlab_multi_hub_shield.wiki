@@ -5,13 +5,13 @@
   <p><em>Development Board</em></p>
 </div>
 
-# Introduction
+## Overview
 
 In this lesson, you will learn how to use the Qwiic connectors included in your UNIT DevLab Multihub Shield. These connectors allow you to expand the I2C protocol through a "plug-and-play" system, making them compatible with the UNIT DevLab ecosystem and any sensor or device using 1mm JST connectors. By using these, you can easily connect sensors and displays while reducing manual wiring. Their strategic distribution across the board enables efficient design and easy scaling.
 
 SparkFun's Qwiic Connect System uses 4-pin JST connectors to quickly interface development boards with sensors, LCDs, relays, and more. In short, Qwiic is a four-pin plug-and-receptacle system that adds an I2C interface to almost any project.
 
-# Key Technical Specifications
+## Key Technical Specifications
 
 All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm connectors to easily integrate sensors, actuators, and other peripherals.
 <div align="center">
@@ -30,7 +30,7 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
   <p><em>Connector Colors</em></p>
 </div>
 
-# UNIT Safety considerations
+## UNIT Safety Considerations
 
 - Be careful with the wires in your connector; make sure the colors are correctly aligned.
 - Verify for your code the pinout for the specific microcontroller of our UNIT Family, like the table listed under.
@@ -45,7 +45,7 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 | UNIT TouchDot S3 | 6 | 5 |
 | UNIT Pulsar H2 | 22 | 12 |
 
-# External Boards Safety Considerations
+## External Board Safety Considerations
 - Verify the specific pin for the external brands boards , for code and connect the right wires to your shield.
 
 | **Tarjeta** | **SCL** | **SDA** |
@@ -57,28 +57,27 @@ All UNIT development boards are Qwiic-compliant, featuring 4-pin JST SH 1.0mm co
 | Nano Board Format| 9 | 8 |
 | XIAO | D5 | D4 |
 
-# Pinout
+## Pinout
 
 <div align="center">
-  <img src="resources/img/qwiic/pinout.png" width="550px" alt="Development Board">
-  <p><em>Pinout Relay Module</em></p>
+  <img src="resources/img/qwiic/pinout.png" width="550px" alt="QWIIC / DevLab pinout">
+  <p><em>QWIIC / DevLab pinout</em></p>
 
 <br/>
 
 </div>
 
-# Use Examples 
-
-## Connections
+## Use Examples
+### Connections
 <div align="center">
-  <img src="resources/img/qwiic/connection.png" width="550px" alt="Development Board">
-  <p><em>Pinout Relay Module</em></p>
+  <img src="resources/img/qwiic/connection.png" width="550px" alt="QWIIC / DevLab connection">
+  <p><em>QWIIC / DevLab connection</em></p>
 
 <br/>
 
 </div>
 
-## Example Code
+### Example Code
 ```cpp 
 #include <Wire.h>
 #include <Adafruit_SSD1306.h>

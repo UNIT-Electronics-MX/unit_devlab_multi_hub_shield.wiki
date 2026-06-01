@@ -17,6 +17,7 @@ Universal modular expansion board for rapid prototyping and education.
 - Buy Now
 - [Getting Started](00_Getting_Started)
 - [Documentation Index](Documentation_Index)
+- [Documentation Standards](Documentation_Standards)
 
 ## Overview
 

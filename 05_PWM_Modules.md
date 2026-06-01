@@ -5,13 +5,13 @@
   <p><em>Development Board</em></p>
 </div>
 
-# Introduction
+## Overview
 
 The 2-channel AO4410 PWM module enables reliable switching of external loads at voltages and currents higher than the microcontroller can natively handle; it is ideal for motor speed control, high-power LED dimming, and other projects requiring precise power regulation via PWM.
 
 </br>
 
-# Key Technical Specifications
+## Key Technical Specifications
 
 <div align="center">
 
@@ -31,7 +31,7 @@ The 2-channel AO4410 PWM module enables reliable switching of external loads at 
 
 ****Use the jumper bridges and the DIP switch to change between Direct and Isolated modes.**
 
-# Pinout
+## Pinout
 
 <div align="center">
   <img src="resources/img/pwm/pinout.png" width="550px" alt="Development Board">
@@ -41,7 +41,7 @@ The 2-channel AO4410 PWM module enables reliable switching of external loads at 
 
 </div>
 
-# Characteristics
+## Features
 
 - 2-channel PWM : Two independent channels for versatile control.
 - 5V and 3.3V Logic : Compatible with 3.3V and 5V microcontrollers.
@@ -49,7 +49,7 @@ The 2-channel AO4410 PWM module enables reliable switching of external loads at 
 - Mode selection : Uses "direct PWM" or an isolated mode using an optocoupler.
 - Isolated grounds : Connects or isolates grounds using a DIP switch.
 
-# Safety Considerations
+## Safety Considerations
 
 - Ensure that the power supply has the correct voltage and current
 - Use wire gauge appropriate for the load current
@@ -57,7 +57,7 @@ The 2-channel AO4410 PWM module enables reliable switching of external loads at 
 - Do not exceed the maximum module specifications
 - Ensure adequate heat dissipation in high-power applications
 
-# USB PD
+## USB PD
 
 To power the circuit, connect a USB-PD power adapter to the USB port. This allows different output voltage levels to be obtained depending on the DIP switch configuration. For this practice, only 5 V will be used, which will be available at the output terminal block.
 
@@ -69,7 +69,9 @@ To power the circuit, connect a USB-PD power adapter to the USB port. This allow
 
 </div>
 
-# Arduino IDE
+## Use Examples
+
+### Arduino IDE
 
 The following code is intended to control the PWM signal in an ascending and descending manner to vary the voltage applied to the motor.
 

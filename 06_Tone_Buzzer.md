@@ -5,7 +5,7 @@
   <p><em>Development Board</em></p>
 </div>
 
-## Introduction
+## Overview
 
 A **passive buzzer** is a component capable of producing sound when it receives an oscillating electrical signal. Unlike an **active buzzer**, a passive buzzer does not generate a fixed sound by itself; instead, it requires the microcontroller to send a signal at a specific frequency.
 
@@ -23,7 +23,7 @@ Before creating a melody, it is important to understand three main concepts:
 
 ---
 
-## 1. Frequency
+### 1. Frequency
 
 **Frequency** indicates how many times a signal repeats in one second. It is measured in Hertz, abbreviated as **Hz**.
 
@@ -50,7 +50,7 @@ because `262 Hz` is a lower frequency than `1047 Hz`.
 
 ---
 
-## 2. Musical Note
+### 2. Musical Note
 
 A musical note can be represented by a frequency. In programming, to apply **clean code** principles, names such as `NOTE_C4`, `NOTE_D4`, `NOTE_E4`, etc., are commonly used.
 
@@ -188,7 +188,7 @@ The following table shows the musical notes, their code notation, and their corr
 
 ---
 
-## 3. Duration of a Note
+### 3. Duration of a Note
 
 Besides knowing which note should sound, it is also necessary to know **how long the note should sound**.
 
@@ -222,7 +222,7 @@ Duration = 1000 / value
 
 ---
 
-## `tone()` Function
+### `tone()` Function
 
 The main function used to generate sound with a passive buzzer is:
 
@@ -240,7 +240,7 @@ This function generates a square wave on a microcontroller pin. That signal make
 
 ---
 
-## Technical Specifications
+## Key Technical Specifications
 
 | Parameter | Description | Min | Max | Unit |
 |---|---|---:|---:|---|
@@ -253,7 +253,7 @@ This function generates a square wave on a microcontroller pin. That signal make
 
 ---
 
-## Usage Considerations
+## Safety Considerations
 
 1. Depending on the note frequency and operating conditions, the buzzer may demand more current than a microcontroller pin can safely supply. To avoid damaging the microcontroller, the module includes a MOSFET that works as a switching stage. This allows the buzzer to be powered from the module power supply while the microcontroller only sends the control signal.
 
@@ -283,7 +283,7 @@ This function generates a square wave on a microcontroller pin. That signal make
 
 ---
 
-## Example Practice
+## Use Examples
 
 ### Materials
 
@@ -293,7 +293,7 @@ This function generates a square wave on a microcontroller pin. That signal make
 
 ---
 
-## Connections
+### Connections
 
 <div align="center">
   <img src="resources/img/buzzer/conn.png" width="550px" alt="Development Board">
@@ -302,7 +302,7 @@ This function generates a square wave on a microcontroller pin. That signal make
 
 ---
 
-## Example Code
+### Example Code
 
 ```cpp
 // The following example is based on the design from the Hardware Hacking practice. Visit the link for more information. Use this example ay tour own risk. 
