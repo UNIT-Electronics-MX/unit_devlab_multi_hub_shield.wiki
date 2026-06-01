@@ -2,7 +2,7 @@
 
 ## Overview
 
-This section explains how to configure Arduino IDE for the UNIT Pulsar C6 development board, which is based on the ESP32 microcontroller.
+This section explains how to configure [Arduino IDE](https://www.arduino.cc/en/software) for the [UNIT Pulsar C6 development board](https://uelectronics.com/producto/unit-pulsar-esp32-c6/), which is based on the ESP32 microcontroller.
 
 <div align="center">
   <img src="resources/img/getting_started/pulsar.jpg" width="420px" alt="UNIT Pulsar C6 development board">
@@ -60,7 +60,8 @@ Open the Library Manager with **Ctrl + Shift + I**, search for **Adafruit NeoPix
 
 Copy and paste the following code:
 
-```arduino
+```c
+
 #include <Adafruit_NeoPixel.h>
 
 #define PIN 8
@@ -75,6 +76,7 @@ void setup() {
 
 void loop() {
 }
+
 ```
 
 ## Pinout
@@ -82,6 +84,6 @@ void loop() {
 It is important to know the pin distribution on the UNIT Pulsar C6 development board. In the previous example, GPIO8 is used because it is connected to the onboard NeoPixel LED.
 
 <div align="center">
-  <img src="/resources/img/pinout.jpeg" width="700px" alt="UNIT Pulsar C6 pinout diagram">
+  <img src="resources/img/pinout.png" width="700px" alt="UNIT Pulsar C6 pinout diagram">
   <p><em>UNIT Pulsar C6 pinout diagram</em></p>
 </div>
