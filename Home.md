@@ -15,8 +15,8 @@ Universal modular expansion board for rapid prototyping and education.
 - Product Wiki
 - Datasheet
 - Buy Now
-- Getting Started
-- [Chapters](Chapters)
+- [Getting Started](00_Getting_Started)
+- [Documentation Index](Documentation_Index)
 
 ## Overview
 
@@ -49,7 +49,4 @@ Universal modular expansion board for rapid prototyping and education.
 
 This project follows the license terms provided by UNIT Electronics.
 
-[Chapter: Modules and Interfaces](Capitulo_prueba)
-
-[All Chapters](Chapters)
-
+[Documentation Index](Documentation_Index)

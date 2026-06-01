@@ -1,4 +1,4 @@
-# Chapter 01: Relay Modules
+# 01 Relay Modules
 
 <div align="center">
   <img src="resources/img/relay/relay.png" width="550px" alt="Development Board">

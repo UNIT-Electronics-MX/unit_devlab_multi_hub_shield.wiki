@@ -1,4 +1,4 @@
-# Chapter 6: Buzzer Module
+# 06 Tone Buzzer
 
 <div align="center">
   <img src="resources/img/buzzer/buzzer-section.png" width="550px" alt="Development Board">

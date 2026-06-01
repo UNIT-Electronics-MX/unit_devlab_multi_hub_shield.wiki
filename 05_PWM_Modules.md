@@ -1,4 +1,4 @@
-# Chapter 05: PWM Modules
+# 05 PWM Modules
 
 <div align="center">
   <img src="resources/img/pwm/pwm-section.png" width="550px" alt="Development Board">

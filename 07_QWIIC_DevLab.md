@@ -1,4 +1,4 @@
-# Chapter 07: QWIIC / DevLab
+# 07 QWIIC / DevLab
 
 <div align="center">
   <img src="resources/img/qwiic/qwiic.png" width="550px" alt="Development Board">

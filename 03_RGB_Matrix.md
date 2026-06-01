@@ -1,4 +1,4 @@
-# Chapter 03: Addressable RGB LEDs
+# 03 RGB Matrix
 
 <div align="center">
   <img src="resources/img/rgb/rgb.png" width="550px" alt="Development Board">

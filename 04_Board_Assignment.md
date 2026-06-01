@@ -1,4 +1,4 @@
-# Chapter 04: Board Assignment
+# 04 Board Assignment
 
 <div align="center">
   <img src="resources/img/boardassignment/boardassignment.png" width="550px" alt="Development Board">
@@ -107,4 +107,3 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
   <img src="resources/img/boardassignment/pinout.png" width="550px" alt="Development Board">
   <p><em>Development Board</em></p>
 </div>
-

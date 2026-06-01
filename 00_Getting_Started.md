@@ -1,4 +1,4 @@
-# Quick Start with Arduino IDE
+# 00 Getting Started
 
 This section explains how to configure Arduino IDE for the UNIT Pulsar C6 development board, which is based on the ESP32 microcontroller.
 
