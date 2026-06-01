@@ -17,7 +17,3 @@
 6. [PWM Modules](06_PWM_Modules)
 7. [Tone Buzzer](07_Tone_Buzzer)
 8. [MikroBus](08_MikroBus)
-
----
-
-[◀ Previous](Home) | [▲ Home](Home) | [Next ▶](00_Getting_Started)

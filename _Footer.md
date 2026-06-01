@@ -2,6 +2,6 @@
 
 <div align="center">
 
-[◀ Home](Home) | [Documentation Index](Documentation_Index) | [Getting Started ▶](00_Getting_Started)
+**UNIT DevLab Multi Hub Shield** | [📖 Documentation Index](Documentation_Index) | [🏠 Home](Home)
 
 </div>
