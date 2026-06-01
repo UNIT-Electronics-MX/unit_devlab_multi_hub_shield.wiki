@@ -10,6 +10,15 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 
 ## Compatibility Zones
 
+
+### Pinout
+
+<div align="center">
+  <img src="resources/img/boardassignment/pinout.png" width="550px" alt="Development Board">
+  <p><em>Development Board</em></p>
+</div>
+
+
 ### MikroBus Format
 - Description: This socket supports the standard dimensions and pinout for mikroBUS format.
 
@@ -25,7 +34,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 ### Feather Format
 - Description: This socket supports the standard dimensions and pinout for Feather Adafruit format
 
-- Pin Count: 25 pins total.
+- Pin Count: 28pins total.
 
 - Compatibility: Supports a diverse range of Feather-based boards, including ESP32 and specialized controllers.
 
@@ -52,7 +61,7 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
 
 - Description: This socket supports the standard dimensions and pinout for ESP32 Devkit C V4.
 
-- Pin Count: 36 pins total.
+- Pin Count: 38 pins total.
 
 - Compatibility: Designed for seamless integration of any development board following the ESP32 DEVKIT C V4
 
@@ -100,10 +109,3 @@ The UNIT DevLab: MultiHub Shield features 7 sockets designed for programming and
   <p><em>Development Board</em></p>
 </div>
 
-
-## Pinout
-
-<div align="center">
-  <img src="resources/img/boardassignment/pinout.png" width="550px" alt="Development Board">
-  <p><em>Development Board</em></p>
-</div>

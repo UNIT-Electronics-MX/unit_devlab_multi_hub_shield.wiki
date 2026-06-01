@@ -1,4 +1,4 @@
-# 04 RGB Matrix
+# 05 RGB Matrix
 
 <div align="center">
   <img src="resources/img/rgb/rgb.png" width="550px" alt="Development Board">
@@ -53,12 +53,12 @@ The image illustrates the required connections, which only need a single digital
 
 ### Example Code
 Load the example code in your board .
-```cpp 
+```cpp
 /** @file Addressable RGB LEDss.ino
 * @brief UNIT Devlab Multi Hub Shield – Modulo Addressable RGB LEDs
 *
-* Este modulo implementa el uso basico de pines digitales 
-* para el uso y funcionamiento de la matriz Addressable RGB LEDs de tu 
+* Este modulo implementa el uso basico de pines digitales
+* para el uso y funcionamiento de la matriz Addressable RGB LEDs de tu
 * Multi Hub Shield con animaciones predefinidas en la biblioteca animations
 *
 *
@@ -87,4 +87,4 @@ void loop() {
     pixels.show();
     delay(1000);
 }
-``` 
+```

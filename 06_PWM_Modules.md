@@ -1,4 +1,4 @@
-# 05 PWM Modules
+# 06 PWM Modules
 
 <div align="center">
   <img src="resources/img/pwm/pwm-section.png" width="550px" alt="Development Board">
@@ -95,9 +95,9 @@ The following code is intended to control the PWM signal in an ascending and des
 int PWM_IN1 = 20;   // PWM pin 1
 int STEP = 5;       //Indicador led de la Pulsar C6
 void setup() {
-  Serial.begin(115200);  
-  Serial.println("Serial inicializado..."); 
-  delay(200);           
+  Serial.begin(115200);
+  Serial.println("Serial inicializado...");
+  delay(200);
 
   pinMode(PWM_IN1, OUTPUT);  // Salida de PWM
 

@@ -1,4 +1,4 @@
-# 06 Tone Buzzer
+# 07 Tone Buzzer
 
 <div align="center">
   <img src="resources/img/buzzer/buzzer-section.png" width="550px" alt="Development Board">
@@ -305,7 +305,7 @@ This function generates a square wave on a microcontroller pin. That signal make
 ### Example Code
 
 ```cpp
-// The following example is based on the design from the Hardware Hacking practice. Visit the link for more information. Use this example ay tour own risk. 
+// The following example is based on the design from the Hardware Hacking practice. Visit the link for more information. Use this example ay tour own risk.
 // https://hardwarehackingmx.wordpress.com/2013/07/03/leccion-11-arduino-tocando-la-clasica-melodia-de-mario-bros/
 
 #define NOTE_E6  1319

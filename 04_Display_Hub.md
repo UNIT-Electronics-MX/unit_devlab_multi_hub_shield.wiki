@@ -1,4 +1,4 @@
-# 03 Display Hub
+# 04 Display Hub
 
 ## Overview
 
@@ -44,7 +44,7 @@ The shield provides a display-oriented area for visual output and user feedback.
   <p><em>OLED display connection</em></p>
 </div>
 
-The QWIIC/DevLab connector provides the following signals:
+The DevLab / Grove / QWIIC / STEMMA connector area provides the following signals:
 
 - VCC: 3.3 V or 5 V, depending on the board configuration.
 - GND: Ground reference.

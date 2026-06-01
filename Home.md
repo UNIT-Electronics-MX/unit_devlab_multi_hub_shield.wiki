@@ -26,7 +26,7 @@ Universal modular expansion board for rapid prototyping and education.
 | Support Shield Format | Pulsar, Xiao, Pi Pico, Feather, Devkit V4, Mikro Bus |
 | Connectivity | I2C, SPI, UART, GPIO, ADC |
 | LED Matrix | 5x5 RGB LED matrix for visual feedback |
-| DevLab Ecosystem | 7 compatible connectors (JST 1mm) with QWIIC-STEMMA compatibility |
+| DevLab Ecosystem | 7 compatible connectors for DevLab, Grove, QWIIC, and STEMMA-compatible I2C modules |
 | Relay Modules | 2 relay modules |
 | Display Hub | I2C 128x64 OLED display, display customization configuration, TFT |
 | PWM Interface | 2 PWM modules |
